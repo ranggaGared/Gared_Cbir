@@ -22,7 +22,10 @@ yarn-error.log
 /.vscode
 /.zed
 
-/Py_cbir/venv/
-/Py_cbir/.venv/
-**/__pycache__/
-*.pyc
+/vendor
+/node_modules
+/.env
+Py_cbir/venv/
+venv/
+__pycache__/
+*.py[cod]
